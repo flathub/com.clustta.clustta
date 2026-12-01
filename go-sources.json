@@ -358,6 +358,27 @@
   },
   {
     "type": "file",
+    "url": "https://proxy.golang.org/golang.org/x/sys/@v/v0.48.0.zip",
+    "dest": "go/pkg/mod/cache/download/golang.org/x/sys/@v",
+    "dest-filename": "v0.48.0.zip",
+    "sha256": "3a47e06431ba1e24d5b2aca3a7ce31fd13faff34df3e5d8e63f105ff9d0c1786"
+  },
+  {
+    "type": "file",
+    "url": "https://proxy.golang.org/golang.org/x/sys/@v/v0.48.0.mod",
+    "dest": "go/pkg/mod/cache/download/golang.org/x/sys/@v",
+    "dest-filename": "v0.48.0.mod",
+    "sha256": "9522f4c9806d1c26586ea80fa56292929bd295865e71981927f52996c6b1c831"
+  },
+  {
+    "type": "file",
+    "url": "https://proxy.golang.org/golang.org/x/sys/@v/v0.48.0.info",
+    "dest": "go/pkg/mod/cache/download/golang.org/x/sys/@v",
+    "dest-filename": "v0.48.0.info",
+    "sha256": "f52c0a8146a472f3c780756e50b62c11d7fcd1f29dd379a962b5cb5cc392cbec"
+  },
+  {
+    "type": "file",
     "url": "https://proxy.golang.org/golang.org/x/text/@v/v0.42.0.zip",
     "dest": "go/pkg/mod/cache/download/golang.org/x/text/@v",
     "dest-filename": "v0.42.0.zip",
@@ -712,27 +733,6 @@
     "dest": "go/pkg/mod/cache/download/golang.org/x/mobile/@v",
     "dest-filename": "v0.0.0-20231127183840-76ac6878050a.info",
     "sha256": "6976af54f83be4c694f66863dad26876405263c6114674ece4460f9b3800e54a"
-  },
-  {
-    "type": "file",
-    "url": "https://proxy.golang.org/golang.org/x/sys/@v/v0.48.0.zip",
-    "dest": "go/pkg/mod/cache/download/golang.org/x/sys/@v",
-    "dest-filename": "v0.48.0.zip",
-    "sha256": "3a47e06431ba1e24d5b2aca3a7ce31fd13faff34df3e5d8e63f105ff9d0c1786"
-  },
-  {
-    "type": "file",
-    "url": "https://proxy.golang.org/golang.org/x/sys/@v/v0.48.0.mod",
-    "dest": "go/pkg/mod/cache/download/golang.org/x/sys/@v",
-    "dest-filename": "v0.48.0.mod",
-    "sha256": "9522f4c9806d1c26586ea80fa56292929bd295865e71981927f52996c6b1c831"
-  },
-  {
-    "type": "file",
-    "url": "https://proxy.golang.org/golang.org/x/sys/@v/v0.48.0.info",
-    "dest": "go/pkg/mod/cache/download/golang.org/x/sys/@v",
-    "dest-filename": "v0.48.0.info",
-    "sha256": "f52c0a8146a472f3c780756e50b62c11d7fcd1f29dd379a962b5cb5cc392cbec"
   },
   {
     "type": "file",
