@@ -54,7 +54,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/eaxum/clustta-client.git
-        tag: v0.4.42-flatpak.1
-        commit: d5d8dbccf89423d2907d8fbee12ff1aebec176d9
+        tag: v0.4.43-flatpak.1
+        commit: 74d5af20c36f575f01d1faf4d37a2820ca461ea2
       - generated-sources.json
       - go-sources.json

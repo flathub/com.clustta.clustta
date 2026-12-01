@@ -540,6 +540,13 @@
   },
   {
     "type": "file",
+    "url": "https://registry.yarnpkg.com/@types/trusted-types/-/trusted-types-2.0.7.tgz#baccb07a970b91707df3a3e8ba6896c57ead2d11",
+    "dest": "flatpak-node/yarn-mirror",
+    "dest-filename": "@types-trusted-types-2.0.7.tgz",
+    "sha512": "49c68f767d5d41cce06e5d101537933a65471542eddfde17260390368c95859eabdaf2e730b25f04f779dd2079d93ff71b7e95235fe0d8c65a5f47300ee5ec7f"
+  },
+  {
+    "type": "file",
     "url": "https://registry.yarnpkg.com/@types/web-bluetooth/-/web-bluetooth-0.0.20.tgz#f066abfcd1cbe66267cdbbf0de010d8a41b41597",
     "dest": "flatpak-node/yarn-mirror",
     "dest-filename": "@types-web-bluetooth-0.0.20.tgz",
@@ -799,6 +806,13 @@
   },
   {
     "type": "file",
+    "url": "https://registry.yarnpkg.com/dompurify/-/dompurify-3.4.15.tgz#30351b34513894f428c13bddb28bff0a027ae804",
+    "dest": "flatpak-node/yarn-mirror",
+    "dest-filename": "dompurify-3.4.15.tgz",
+    "sha512": "11406333e07e9640c4e35884f360c34827e4a0f19f5f1f08c45c4f3233739bf524e310deb7beeb4cdf70aa5c65560ef590aed71ae50cbfac14c49530c2ff97cb"
+  },
+  {
+    "type": "file",
     "url": "https://registry.yarnpkg.com/easy-bem/-/easy-bem-1.1.1.tgz#1bfcc10425498090bcfddc0f9c000aba91399e03",
     "dest": "flatpak-node/yarn-mirror",
     "dest-filename": "easy-bem-1.1.1.tgz",
@@ -876,10 +890,24 @@
   },
   {
     "type": "file",
+    "url": "https://registry.yarnpkg.com/marked/-/marked-14.0.0.tgz#79a1477358a59e0660276f8fec76de2c33f35d83",
+    "dest": "flatpak-node/yarn-mirror",
+    "dest-filename": "marked-14.0.0.tgz",
+    "sha512": "b888f8f9f690f8c807830516d65d8fb0f82564b38b393d6e12bb74e9d00fb71da48ed78b0246ec77fd0589883f3064be8bb64a2dbef0d960a5c4793338ebabc9"
+  },
+  {
+    "type": "file",
     "url": "https://registry.yarnpkg.com/mitt/-/mitt-3.0.1.tgz#ea36cf0cc30403601ae074c8f77b7092cdab36d1",
     "dest": "flatpak-node/yarn-mirror",
     "dest-filename": "mitt-3.0.1.tgz",
     "sha512": "bca8af0137ebf7b976fd00426009176036eb2163ccd8820a125ed83e18c2bca946de4136826fae068ea71172b7339fc57e1fc52e9284c73390dc926824614a07"
+  },
+  {
+    "type": "file",
+    "url": "https://registry.yarnpkg.com/monaco-editor/-/monaco-editor-0.57.0.tgz#9889fb51ddc27fe90e6da0e96c237c852adc4654",
+    "dest": "flatpak-node/yarn-mirror",
+    "dest-filename": "monaco-editor-0.57.0.tgz",
+    "sha512": "e41908f4a1a8aab36f04651ed79fd0959ab73a8a19f162e0d40c53a5aa874423f71cda733cf64a136103cfc33b73e551982794c3506ba78731fcf5a6de423fe4"
   },
   {
     "type": "file",
